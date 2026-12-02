@@ -14,7 +14,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Python developer and AI/ML enthusiast** who enjoys turning ideas into practical, working software. I build across the stack, from data pipelines and machine learning models in Python to interactive interfaces with React and TypeScript, backed by SQL databases.
+I'm a ** AI/ML enthusiast and Python developer ** who enjoys turning ideas into practical, working software. I build across the stack, from data pipelines and machine learning models in Python to interactive interfaces with React and TypeScript, backed by SQL databases.
 
 I learn by building: every project is a chance to sharpen my problem-solving, write cleaner code, and pick up new tools. I'm now looking for my **first role as a software developer**, where I can contribute to innovative projects and keep growing with a strong team.
 
